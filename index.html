@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Photo Gallery</title>
+	<link rel="stylesheet" href="css/gallery.css">
+	<script src = "js/gallery.js"></script>
+</head>
+<body onload="settabindex()">
+	<h1 id = "design"> Preview of a few Yoga Poses</h1>
+	<div id = "image">
+		Hover over an image below to display here.
+	</div>
+
+    <div class= "flex">
+	<img class = "preview" alt = "Bridge Pose" src = "images/bridge.jpg"  onmouseover = "upDate(this)" onfocus="upDate(this)" onmouseout= "unDo()" onblur="unDo()">
+	
+	<img class = "preview" alt = "Tree Pose" src = "images/treepose.jpg" onmouseover = "upDate(this)" onfocus="upDate(this)" onmouseout = "unDo()" onblur="unDo()">
+	
+	<img class = "preview" alt = "Triangle Pose" src = "images/trianglepose.jpg"  onmouseover = "upDate(this)" onfocus="upDate(this)" onmouseout = "unDo()" onblur="unDo()">
+
+  <img class = "preview" alt = "Warrior Pose" src = "images/warriorpose.jpg" onmouseover = "upDate(this)" onfocus="upDate(this)" onmouseout = "unDo()" onblur="unDo()">
+
+  <img class = "preview" alt = "Cobra Pose" src = "images/cobra.jpg"  onmouseover = "upDate(this)" onfocus="upDate(this)" onmouseout = "unDo()" onblur="unDo()" >
+
+
+  <img class = "preview" alt = "Downward Dog Pose" src = "images/downwarddogpose.jpg" onmouseover = "upDate(this)" onfocus="upDate(this)" onmouseout = "unDo()" onblur="unDo()">
+  </div>
+	
+</html>
